@@ -1,12 +1,5 @@
 The following is an exhaustive list of differences between plushu and Dokku.
 
-## Installation and Dependencies
-
-- The core of plushu has no dependencies (apart from Bash and sometimes sudo).
-  - Dokku has several dependencies that it sets up on install, and only expects to run in an Ubuntu environment.
-- plushu's installation is a Bash script (that can be run immediately after downloading, making its "bootstrap script" two lines total).
-  - Dokku's installation (after the significantly-heavier bootstrap script) is a Makefile.
-
 ## Project structure
 
 - Each command in plushu (with few exceptions), including core commands, has its own plugin, with documentation.
@@ -14,18 +7,30 @@ The following is an exhaustive list of differences between plushu and Dokku.
 - plushu provides all its features through small, modular plugins, each of which is maintained in a separate repository.
   - Dokku keeps everything in one repository, which includes all its Docker, Git, and nginx handling (with a note to "keep it small").
 
+## Installation and Dependencies
+
+- The core of plushu has no dependencies (apart from Bash and sometimes sudo).
+  - Dokku has several dependencies that it sets up on install, and only expects to run in an Ubuntu environment.
+- plushu's installation is a Bash script (that can be run immediately after downloading, making its "bootstrap script" two lines total).
+  - Dokku's installation (after the significantly-heavier bootstrap script) is a Makefile.
+
 ## File structure
 
 - plushu keeps all its files in the plushu root directory (/home/plushu by default), and symlinks any files that must be present elsewhere in the filesystem (eg. the man page and script in /bin).
   - Dokku copies its files into the filesystem and reads its plugins from /var/lib/dokku/plugins (although /home/dokku/plugins still exists after install).
-- plushu, in general, uses subdirectories more than Dokku.
+- plushu, as a pattern, uses subdirectories more than Dokku.
   - Dokku frequently keeps unrelated files in the same directory as other special files with significant names.
 
 ## Plugin structure
 
 - plushu plugins can implement a command as a "command" script, and/or subcommands as "subcommands/" scripts.
   - Dokku plugins can only implement commands by listening on a "commands" hook.
-- plushu plugins keep their hook scripts (other than "commands" and "install") in the "hooks" subdirectory.
+- plushu has a command to retrieve and install a plugin, and to (re)run a plugin's install script.
+  - Dokku only has a "plugins-install" command that runs the "install" hook for every plugin every time it is run. Dokku does not include a mechanism to download plugins.
+- All plushu commands run as the "plushu" user. plushu plugins will check for the presence of their dependencies in their install scripts, but dependencies are expected to be installed by root, outside of the plushu user-command system.
+  - Dokku runs most commands as the "dokku" user, but special-cases the "plugins-install" command so it can run as root. Plugin install scripts may perform several operations that only work when expecting to be run as the superuser.
+- plushu plugins keep their hook scripts in the "hooks" subdirectory. (For the purposes of this classification, "commands" and "install" scripts don't count as hooks.)
+  - Dokku plugins are meant to use hook scripts for everything, so all hooks go in the plugin directory's root.
 
 ## Run structure
 
