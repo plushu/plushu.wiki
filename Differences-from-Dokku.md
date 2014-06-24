@@ -2,9 +2,9 @@ The following is an exhaustive list of differences between plushu and Dokku.
 
 ## Installation and Dependencies
 
-- The core of plushu has no dependencies (apart from Bash).
+- The core of plushu has no dependencies (apart from Bash and sometimes sudo).
   - Dokku has several dependencies that it sets up on install, and only expects to run in an Ubuntu environment.
-- plushu's installation is a Bash script (that can be run by another "bootstrap" script).
+- plushu's installation is a Bash script (that can be run immediately after downloading, making its "bootstrap script" two lines total).
   - Dokku's installation (after the significantly-heavier bootstrap script) is a Makefile.
 
 ## Project structure
@@ -16,7 +16,7 @@ The following is an exhaustive list of differences between plushu and Dokku.
 
 ## File structure
 
-- plushu keeps all its files in the plushu root directory (/home/plushu by default), and symlinks any files that go elsewhere in the filesystem (eg. the man page and script in /bin).
+- plushu keeps all its files in the plushu root directory (/home/plushu by default), and symlinks any files that must be present elsewhere in the filesystem (eg. the man page and script in /bin).
   - Dokku copies its files into the filesystem and reads its plugins from /var/lib/dokku/plugins (although /home/dokku/plugins still exists after install).
 - plushu, in general, uses subdirectories more than Dokku.
   - Dokku frequently keeps unrelated files in the same directory as other special files with significant names.
@@ -25,7 +25,7 @@ The following is an exhaustive list of differences between plushu and Dokku.
 
 - plushu plugins can implement a command as a "command" script, and/or subcommands as "subcommands/" scripts.
   - Dokku plugins can only implement commands by listening on a "commands" hook.
-- plushu plugins keep their hook scripts (other than "commands") in the "hooks" subdirectory.
+- plushu plugins keep their hook scripts (other than "commands" and "install") in the "hooks" subdirectory.
 
 ## Run structure
 
@@ -39,4 +39,4 @@ The following is an exhaustive list of differences between plushu and Dokku.
 
 ## Obvious things
 
-- Variables that start with DOKKU in Dokku have PLUSHU_ equivalents in plushu.
+- Names that start with "dokku" or "DOKKU_" in Dokku start with "plushu" or "PLUSHU_" in plushu.
