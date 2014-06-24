@@ -4,8 +4,8 @@ The following is an exhaustive list of differences between plushu and Dokku.
 
 - Each command in plushu (with few exceptions), including core commands, has its own plugin, with documentation.
   - Dokku mixes commands between its main script, its "core" plugin, and dedicated plugins.
-- plushu provides all its features through small, modular plugins, each of which is maintained in a separate repository.
-  - Dokku keeps everything in one repository, which includes all its Docker, Git, and nginx handling (with a note to "keep it small").
+- The core of plushu contains only the framework for managing plugins and their commands: any further functionality is maintained outside the core repository in separate plugin(s).
+  - The base Dokku project includes a system to receive apps via Git, build them as Docker containers, and virtual-host them with Nginx.
 
 ## Installation and Dependencies
 
@@ -31,8 +31,9 @@ The following is an exhaustive list of differences between plushu and Dokku.
   - Dokku runs most commands as the "dokku" user, but special-cases the "plugins-install" command so it can run as root. Plugin install scripts may perform several operations that only work when expecting to be run as the superuser.
 - plushu plugins keep their hook scripts in the "hooks" subdirectory. (For the purposes of this classification, "commands" and "install" scripts don't count as hooks.)
   - Dokku plugins are meant to use hook scripts for everything, so all hooks go in the plugin directory's root.
+- Dokku uses re-entrant commands for some functions and "hook" scripts for others.
 
-## Run structure
+## Execution structure
 
 - plushu sets the plushu shell script as the login shell for the plushu user, so it applies to every login as plushu. `.ssh/authorized_keys` is used as it would be for any other user.
   - Dokku uses [sshcommand][] to explicitly set the dokku shell script as a command for each key in `.ssh/authorized_keys`. Any key added to the file by other means will not start in the context of the Dokku script.
@@ -42,6 +43,7 @@ The following is an exhaustive list of differences between plushu and Dokku.
 [sshcommand]: https://github.com/progrium/sshcommand
 [pluginhook]: https://github.com/progrium/pluginhook
 
-## Obvious things
+## Name/varaible differences
 
 - Names that start with "dokku" or "DOKKU_" in Dokku start with "plushu" or "PLUSHU_" in plushu.
+- plushu does not have a PLUGIN_PATH variable (plugins are expected to be in $PLUSHU_ROOT/plugins).
