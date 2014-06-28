@@ -1,5 +1,14 @@
 ## The bash boilerplate
 
+The following 2 lines open every executable script in plushu:
+
+```bash
+#!/usr/bin/env bash
+set -eo pipefail
+```
+
+The following is the rationale for each.
+
 ### Line 1 (shebang)
 
     #!/usr/bin/env bash
