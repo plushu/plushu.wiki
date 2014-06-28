@@ -31,7 +31,10 @@ The following is an exhaustive list of differences between plushu and Dokku.
   - Dokku runs most commands as the "dokku" user, but special-cases the "plugins-install" command so it can run as root. Plugin install scripts may perform several operations that only work when expecting to be run as the superuser.
 - plushu plugins keep their hook scripts in the "hooks" subdirectory. (For the purposes of this classification, "commands" and "install" scripts don't count as hooks.)
   - Dokku plugins are meant to use hook scripts for everything, so all hooks go in the plugin directory's root.
-- Dokku uses re-entrant commands for some functions and "hook" scripts for others.
+- plushu calls hooks for functionality implemented by plugins.
+  - Dokku uses re-entrant commands for its "core" functions, and runs "hook" scripts in these commands for other plugins to add.
+- plushu uses README files in plugins for help.
+  - Dokku has every plugin listen for the "help" command and output some usage directions for its implemented commands separately.
 
 ## Execution structure
 
@@ -39,11 +42,13 @@ The following is an exhaustive list of differences between plushu and Dokku.
   - Dokku uses [sshcommand][] to explicitly set the dokku shell script as a command for each key in `.ssh/authorized_keys`. Any key added to the file by other means will not start in the context of the Dokku script.
 - plushu runs hook scripts found via file globbing, individually.
   - Dokku uses [pluginhook][] to call its hooks, piping the output of each script into the next one.
+- Hooks in plushu can be granularly ordered by placing numbered files in a subdirectory with the hook's name.
+  - Dokku / pluginhook expects plugins to be numbered, and uses plugin names for priority.
 
 [sshcommand]: https://github.com/progrium/sshcommand
 [pluginhook]: https://github.com/progrium/pluginhook
 
-## Name/varaible differences
+## Name/variable differences
 
 - Names that start with "dokku" or "DOKKU_" in Dokku start with "plushu" or "PLUSHU_" in plushu.
 - plushu does not have a PLUGIN_PATH variable (plugins are expected to be in $PLUSHU_ROOT/plugins).
