@@ -22,3 +22,5 @@ We use `/usr/bin/env` to get the path to `bash` because certain systems may be s
 We `set -e` so that any uncaught error in the script will cause it to exit, and we `set -o pipefail` so that an error in the middle of a pipeline will read as a failure as well (normally, the success or failure of a pipeline is decided by the last command in it).
 
 Without exiting on uncaught errors, a script may continue execution after an unforeseen problem has arisen, further compounding whatever issue may have caused it to fail.
+
+Using `set -e` as a standard practice is not universally agreed upon, but [when used properly](http://fvue.nl/wiki/Bash:_Error_handling), it comes out better than the alternative.
