@@ -27,8 +27,8 @@ The following is an exhaustive list of differences between plushu and Dokku.
   - Dokku plugins can only implement commands by listening on a "commands" hook.
 - plushu has a command to retrieve and install a plugin, and to (re)run a plugin's install script.
   - Dokku only has a "plugins-install" command that runs the "install" hook for every plugin every time it is run. Dokku does not include a mechanism to download plugins.
-- All plushu commands run as the "plushu" user. plushu plugins will check for the presence of their dependencies in their install scripts, but dependencies are expected to be installed by root, outside of the plushu user-command system.
-  - Dokku runs most commands as the "dokku" user, but special-cases the "plugins-install" command so it can run as root. Plugin install scripts may perform several operations that only work when expecting to be run as the superuser.
+- plushu doesn't change the user running it. Plugin installation is expected to be run by root (if necessary), and the rest of the commands are expected to be run via the "plushu" user.
+  - Dokku uses sudo to re-run itself as the "dokku" user, to drop root privileges, except in the case of the "plugins-install" command.
 - plushu plugins keep their hook scripts in the "hooks" subdirectory. (For the purposes of this classification, "commands" and "install" scripts don't count as hooks.)
   - Dokku plugins are meant to use hook scripts for everything, so all hooks go in the plugin directory's root.
 - plushu calls hooks for functionality implemented by plugins.
