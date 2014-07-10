@@ -36,3 +36,7 @@ Plugin install scripts are designed to work correctly when run multiple times.
 For tasks that involve modifications to the system and its environment, plushu plugin installation scripts suggest actions when run as the plushu user, and take the suggested actions when run as the root user. This allows a facility for custom tailoring (using the plushu user to install a plugin then taking alternative actions) and a facility for one-shot convenience (using the root user to just have the install script do everything).
 
 The origins of this dichotomy come from needing root permissions for most system modifications (like adding startup scripts or user groups), but it is carried through for other tasks that the plushu user could technically do as well (specifically, installing dependency plugins).
+
+## Plugin file structure
+
+Plugins should store data in a directory under $PLUSHU_ROOT.
