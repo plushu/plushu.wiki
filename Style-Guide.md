@@ -39,4 +39,4 @@ The origins of this dichotomy come from needing root permissions for most system
 
 ## Plugin file structure
 
-Plugins should store data in a directory under $PLUSHU_ROOT.
+At runtime, plugins should store data in a directory under $PLUSHU_ROOT.
