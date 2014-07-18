@@ -41,4 +41,4 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
     - plushu/plushu-config
     - plushu/plushu-backup
     - plushu/plushu-apps
-  - plushu/plushu-dokku-plugins-plugin should be installed separately.
+  - If you need compatibility with plugins developed for Dokku, plushu/plushu-dokku-plugins-plugin should be installed separately.
