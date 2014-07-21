@@ -7,7 +7,11 @@
 
 ## App Ecosystem plugins
 
-See [[Plugin Roadmap]]
+- plushu/plushu-git-receive-app
+  - Calls the `build`, `release`, and `deploy` hooks when a plugin is received via Git.
+  - Depends on plushu/plushu-git-hooking
+
+See [[Plugin Roadmap]] for more
 
 ## Meta-Package plugins
 
