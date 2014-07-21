@@ -1,6 +1,6 @@
 ## The bash boilerplate
 
-The following 2 lines begin every Bash script in plushu:
+The following 2 lines begin every Bash script in Plushu and its plugins:
 
 ```bash
 #!/usr/bin/env bash
