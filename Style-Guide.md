@@ -29,7 +29,7 @@ Using `set -e` as a standard practice is not universally agreed upon, but [when 
 
     [[ $PLUSHU_TRACE ]] && set -x
 
-This line sets the script to output a trace of every command executed, for debugging. This allows a user to set "PLUSHU_TRACE=true" in `.plushurc` to turn debug mode on for every action taken in Plushu.
+This line sets the script to output a trace of every command executed, for debugging. This allows a user to set "export PLUSHU_TRACE=true" in `.plushurc` to turn debug mode on for every action taken when running a command in Plushu.
 
 (The `plushu` script itself places the second part of line 2 farther down in the script's execution, after the `.plushurc` that would set it has been sourced.)
 
