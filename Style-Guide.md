@@ -13,7 +13,7 @@ The following is the rationale for each part of this.
 
     #!/usr/bin/env bash
 
-We use `/usr/bin/env` to get the path to `bash` because certain systems may be set up so that a newer-installed version of `bash` is placed higher in `$PATH` than `/usr/bin/bash`. This is common in Mac OS X environments, which historically ship with an old (3.*) version of bash in `/usr/bin`, where developers often install a more recent one in their home directory (via `brew` or `macports`) to use when test a script's correctness. 
+We use `/usr/bin/env` to get the path to `bash` because certain systems may be set up so that a newer-installed version of `bash` is placed higher in `$PATH` than `/usr/bin/bash`. This is common in Mac OS X environments, which historically ship with an old (3.*) version of bash in `/usr/bin`, where developers often install a more recent one in their home directory (via `brew` or `macports`) to use when testing a script's correctness. 
 
 ### Line 2 (options)
 
