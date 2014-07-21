@@ -10,6 +10,8 @@
 - plushu/plushu-git-receive-app
   - Calls the `build`, `release`, and `deploy` hooks when a plugin is received via Git.
   - Depends on plushu/plushu-git-hooking
+- plushu/plushu-buildstep
+  - Builds an [[App Container]] by loading a tarfile into progrium/buildstep.
 
 See [[Plugin Roadmap]] for more
 
