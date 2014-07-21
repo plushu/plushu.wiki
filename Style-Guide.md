@@ -1,13 +1,13 @@
 ## The bash boilerplate
 
-The following 2 lines open every executable script in plushu:
+The following 2 lines begin every Bash script in plushu:
 
 ```bash
 #!/usr/bin/env bash
-set -eo pipefail
+set -eo pipefail; [[ $PLUSHU_TRACE ]] && set -x
 ```
 
-The following is the rationale for each.
+The following is the rationale for each part of this.
 
 ### Line 1 (shebang)
 
@@ -24,6 +24,14 @@ We `set -e` so that any uncaught error in the script will cause it to exit, and 
 Without exiting on uncaught errors, a script may continue execution after an unforeseen problem has arisen, further compounding whatever issue may have caused it to fail.
 
 Using `set -e` as a standard practice is not universally agreed upon, but [when used properly](http://fvue.nl/wiki/Bash:_Error_handling), it comes out better than the alternative.
+
+### Line 2, continued (tracing)
+
+    [[ $PLUSHU_TRACE ]] && set -x
+
+This line sets the script to output a trace of every command executed, for debugging. This allows a user to set "PLUSHU_TRACE=true" in `.plushurc` to turn debug mode on for every action taken in Plushu.
+
+(The `plushu` script itself places the second part of line 2 farther down in the script's execution, after the `.plushurc` that would set it has been sourced.)
 
 ## Plugin install scripts
 
