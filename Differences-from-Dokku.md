@@ -21,6 +21,11 @@ The following is an exhaustive list of differences between plushu and Dokku.
 - Plushu, as a pattern, uses subdirectories more than Dokku.
   - Dokku frequently keeps unrelated files in the same directory as other special files with significant names.
 
+## Code conventions
+
+- Plushu uses UPPERCASE for variables that come from / are exported to the environment, and lowercase for script-local variables.
+  - Dokku uses UPPERCASE for both environment and script variables, with the occasional lowercase script variable name.
+
 ## Plugin structure
 
 - Plushu plugins can implement a command as a "command" script, and/or subcommands as "subcommands/" scripts.
