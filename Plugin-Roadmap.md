@@ -7,8 +7,6 @@
 
 App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-docker.
 
-- plushu/plushu-config
-  - Configures environment variables for apps.
 - plushu/plushu-release-env
   - Adds a sourceable file of environment variables to profile.d in an [[App Container]].
 - plushu/plushu-start-web-deploy
