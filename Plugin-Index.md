@@ -7,6 +7,8 @@
 
 ## App Ecosystem plugins
 
+App ecosystem plugins that deal with [[App Container]]s depend on [plushu/plushu-docker](https://github.com/plushu/plushu-docker).
+
 - [plushu/plushu-config](https://github.com/plushu/plushu-config)
   - Provides configurable environment variables for apps.
 - [plushu/plushu-git-receive-app](https://github.com/plushu/plushu-git-receive-app)
