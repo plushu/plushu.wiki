@@ -21,8 +21,6 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
   - See the [[Addon Index]] for a list of addon services.
 - plushu/plushu-backup
   - Backs up configurations for apps.
-- plushu/plushu-apps
-  - Miscellaneous app management sub-commands (delete, url, run, logs)
 
 ## Meta-Package plugins
 
