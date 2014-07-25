@@ -7,6 +7,8 @@
 
 ## App Ecosystem plugins
 
+- [plushu/plushu-config](https://github.com/plushu/plushu-config)
+  - Provides configurable environment variables for apps.
 - [plushu/plushu-git-receive-app](https://github.com/plushu/plushu-git-receive-app)
   - Calls the `build`, `release`, and `deploy` hooks when a plugin is received via Git.
   - Depends on [plushu/plushu-git-hooking](https://github.com/plushu/plushu-git-hooking)
