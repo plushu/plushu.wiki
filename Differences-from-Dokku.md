@@ -26,7 +26,7 @@ The following is an exhaustive list of differences between plushu and Dokku.
 - Plushu, in general, outputs less than Dokku.
   - Dokku's `config` commands outputs usage with (some) errors.
     - Plushu's `config` errors only list the error.
-  - Dokku's `config:set` and `config:unset` command outputs the set variables.
+  - Dokku's `config:set` and `config:unset` commands output the changed variables.
     - Plushu's stay quiet.
   - Dokku's `config` prints an error (and exits non-zero) when an app has no config vars.
     - Plushu outputs nothing when an app has no config to output.
