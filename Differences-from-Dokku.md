@@ -21,8 +21,19 @@ The following is an exhaustive list of differences between plushu and Dokku.
 - Plushu, as a pattern, uses subdirectories more than Dokku.
   - Dokku frequently keeps unrelated files in the same directory as other special files with significant names.
 
-## Code conventions
+## Style / Code conventions
 
+- Plushu, in general, outputs less than Dokku.
+  - Dokku's `config` commands outputs usage with (some) errors.
+    - Plushu's `config` errors only list the error.
+  - Dokku's `config:set` and `config:unset` command outputs the set variables.
+    - Plushu's stay quiet.
+  - Dokku's `config` prints an error (and exits non-zero) when an app has no config vars.
+    - Plushu outputs nothing when an app has no config to output.
+  - Dokku's `config`'s normal output starts with "=== $APP config vars ===" and is followed by a colon-separated and space justified list.
+    - Plushu's `config` output is shell-compatible pairs (which Dokku only does with `config --shell`), and its justified-and-colon-separated output (`config:pretty`) has no header.
+- Plushu outputs error messages to stderr.
+  - Dokku outputs error messages to stdout.
 - Plushu uses UPPERCASE for variables that come from / are exported to the environment, and lowercase for script-local variables.
   - Dokku uses UPPERCASE for both environment and script variables, with the occasional lowercase script variable name.
 
