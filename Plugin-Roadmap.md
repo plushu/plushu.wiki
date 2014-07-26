@@ -7,10 +7,6 @@
 
 App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-docker.
 
-- plushu/plushu-release-env
-  - Adds a sourceable file of environment variables to profile.d in an [[App Container]].
-- plushu/plushu-start-web-deploy
-  - Runs a built [[App Container]] locally.
 - plushu/plushu-nginx-vhost
   - Runs an Nginx instance as a virtual host interface for locally-running [[App Container]]s.
 - plushu/plushu-apps
