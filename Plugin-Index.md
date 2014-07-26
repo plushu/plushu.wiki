@@ -5,7 +5,7 @@
 - [plushu/plushu-git-hooking](https://github.com/plushu/plushu-git-hooking)
   - Implements git-shell commands for git repositories, setting them up so they will call out to hooks for other plugins.
 
-## App Ecosystem plugins
+## Core App Ecosystem plugins
 
 App ecosystem plugins that deal with [[App Container]]s depend on [plushu/plushu-docker](https://github.com/plushu/plushu-docker).
 
