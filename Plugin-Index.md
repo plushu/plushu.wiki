@@ -16,6 +16,10 @@ App ecosystem plugins that deal with [[App Container]]s depend on [plushu/plushu
   - Depends on [plushu/plushu-git-hooking](https://github.com/plushu/plushu-git-hooking)
 - [plushu/plushu-buildstep](https://github.com/plushu/plushu-buildstep)
   - Builds an [[App Container]] by loading a tarfile into [progrium/buildstep](https://github.com/progrium/buildstep).
+- [plushu/plushu-release-env](https://github.com/plushu/plushu-release-env)
+  - Adds a sourceable file of environment variables to .profile.d in an [[App Container]].
+- [plushu/plushu-start-web-deploy](https://github.com/plushu/plushu-start-web-deploy)
+  - Runs a built [[App Container]] locally.
 
 See [[Plugin Roadmap]] for more
 
