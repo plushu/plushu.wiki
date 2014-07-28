@@ -7,7 +7,7 @@
 
 App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-docker.
 
-- plushu/plushu-nginx-vhost
+- plushu/plushu-nginx-app-vhosts
   - Runs an Nginx instance as a virtual host interface for locally-running [[App Container]]s.
 - plushu/plushu-apps
   - Implements `delete`, `run`, `url`, and `logs` subcommands for interacting with apps and app containers.
@@ -22,6 +22,8 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
   - See https://github.com/plushu/plushu-apps/issues/1
 - plushu/plushu-domains
   - Sets up apps for multiple domains.
+- plushu/plushu-nginx-domains
+  - Sets up Nginx config to use multiple domains.
 
 ## Meta-Package plugins
 
