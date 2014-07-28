@@ -1,7 +1,9 @@
 ## Dependency / Integration plugins
 
 - [plushu/plushu-docker](https://github.com/plushu/plushu-docker)
-  - Provides plushu integration with Docker.
+  - Provides Plushu integration with Docker.
+- [plushu/plushu-nginx](https://github.com/plushu/plushu-nginx)
+  - Provides Plushu integration with Nginx.
 - [plushu/plushu-git-hooking](https://github.com/plushu/plushu-git-hooking)
   - Implements git-shell commands for git repositories, setting them up so they will call out to hooks for other plugins.
 
