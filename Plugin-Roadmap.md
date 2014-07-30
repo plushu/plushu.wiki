@@ -25,10 +25,6 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
 - plushu/plushu-logs
   - Dedicated plugin for proper logging (may reach out to another plugin for specifically logging apps).
   - See https://github.com/plushu/plushu-apps/issues/1
-- plushu/plushu-domains
-  - Sets up apps for multiple domains.
-- plushu/plushu-nginx-domains
-  - Sets up Nginx config to use multiple domains.
 
 ## Meta-Package plugins
 
