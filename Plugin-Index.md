@@ -22,6 +22,8 @@ App ecosystem plugins that deal with [[App Container]]s depend on [plushu/plushu
   - Adds a sourceable file of environment variables to .profile.d in an [[App Container]].
 - [plushu/plushu-start-web-deploy](https://github.com/plushu/plushu-start-web-deploy)
   - Runs a built [[App Container]] locally.
+- [plushu/plushu-nginx-app-vhosts](https://github.com/plushu/plushu/plushu-nginx-app-vhosts)
+  - Runs an Nginx instance as a virtual host interface for locally-running [[App Container]]s.
 
 See [[Plugin Roadmap]] for more
 
