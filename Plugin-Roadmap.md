@@ -7,8 +7,13 @@
 
 App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-docker.
 
-- plushu/plushu-nginx-app-vhosts
-  - Runs an Nginx instance as a virtual host interface for locally-running [[App Container]]s.
+- plushu/plushu-cavanagh
+  - Container App Virtualization Applying Nginx As Global Host
+  - Runs an Nginx container as a virtual host interface for locally-running [[App Container]]s.
+  - Fancy-pants name because, at this point, it's getting hard to have short, descriptive names to describe differences.
+- plushu/plushu-ianblack
+  - Interface Applying Node.js By Linking Application Container Kvolumes
+  - Runs a Node.js app in a container as a virtual host interface for locally-running [[App Container]]s.
 - plushu/plushu-apps
   - Implements `delete`, `run`, `url`, and `logs` subcommands for interacting with apps and app containers.
 - plushu/plushu-addons
