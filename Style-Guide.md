@@ -37,7 +37,7 @@ This line sets the script to output a trace of every command executed, for debug
 
 ### Quoting
 
-Variables in Plushu are *always* quoted unless whitespace splitting or globbing is *explicitly needed*.
+Except for assignment, variables in Plushu are *always* quoted unless whitespace splitting or globbing is *explicitly needed*.
 
 Even if a variable will never have a value with whitespace or glob characters, it is still quoted, for consistency. Also, you never know when some outside factor will break your assumptions about the "expected" value (see [stuartpb/dokku-rethinkdb-plugin#4](https://github.com/stuartpb/dokku-rethinkdb-plugin/issues/4), where an unexpected `"<no value>"` resulted in a check against both `"<no"` and `"value>"`).
 
