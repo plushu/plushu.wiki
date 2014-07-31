@@ -33,26 +33,8 @@ This line sets the script to output a trace of every command executed, for debug
 
 (The `plushu` script itself places the second part of line 2 farther down in the script's execution, after the `.plushurc` that would set it has been sourced.)
 
-## Other Bash conventions
-
-### Quoting
+## Quoting
 
 Except for assignment, variables in Plushu are *always* quoted unless whitespace splitting or globbing is *explicitly needed*.
 
 Even if a variable will never have a value with whitespace or glob characters, it is still quoted, for consistency. Also, you never know when some outside factor will break your assumptions about the "expected" value (see [stuartpb/dokku-rethinkdb-plugin#4](https://github.com/stuartpb/dokku-rethinkdb-plugin/issues/4), where an unexpected `"<no value>"` resulted in a check against both `"<no"` and `"value>"`).
-
-## Plugin install scripts
-
-### Re-runnability
-
-Plugin install scripts are designed to work correctly when run multiple times.
-
-### User-based switching
-
-For tasks that involve modifications to the system and its environment, plushu plugin installation scripts suggest actions when run as the plushu user, and take the suggested actions when run as the root user. This allows a facility for custom tailoring (using the plushu user to install a plugin then taking alternative actions) and a facility for one-shot convenience (using the root user to just have the install script do everything).
-
-The origins of this dichotomy come from needing root permissions for most system modifications (like adding startup scripts or user groups), but it is carried through for other tasks that the plushu user could technically do as well (specifically, installing dependency plugins).
-
-## Plugin file structure
-
-At runtime, plugins should store data in a directory under $PLUSHU_ROOT.
