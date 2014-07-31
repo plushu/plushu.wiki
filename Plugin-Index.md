@@ -26,6 +26,8 @@ App ecosystem plugins that deal with [[App Container]]s depend on [plushu/plushu
   - Runs an Nginx instance as a virtual host interface for locally-running [[App Container]]s.
 - [plushu/plushu-domains](https://github.com/plushu/plushu-domains)
   - Configures domains to make apps available on.
+- [plushu/plushu-app-name-domain](https://github.com/plushu/plushu-app-name-domain)
+  - Provides the default domain for an app based on its name.
 
 See [[Plugin Roadmap]] for more
 
