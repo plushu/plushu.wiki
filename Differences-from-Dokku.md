@@ -77,7 +77,7 @@ See [[Dokku Rosetta Stone]] for a quick reference including some of the more tri
   - Dokku uses a script with a series of "export" statements (named "ENV").
 - Plushu determines the domains to virtual-host an app on via hook. The domain, or list of domains, can be read by running `plushu domains:all`. Plushu does not write these domains to a file beyond plushu-nginx-app-vhosts writing them in the app's nginx.conf.
   - Dokku, in its post-deploy configuration for an app, chooses a single domain, akin to the default name defined by plushu-app-name-domain, and writes this to `$DOKKU_ROOT/$APP/URL`. Running `dokku url $APP` will read the contents of this file.
-  - Running `"$PLUSHU_ROOT/plugins/app-name-domain/hooks/apps-domains" "$app"` will give the default domain for an app, akin to what would be written to `$DOKKU_ROOT/$APP/URL` in Dokku. However, that would be extremely brittle, so you should never actually do it.
+  - Running `"$PLUSHU_ROOT/plugins/app-name-domain/hooks/apps-domains" "$app"` will give the default domain for an app, akin to what would be written to `$DOKKU_ROOT/$APP/URL` in Dokku. However, that would be extremely brittle, so you should never actually do it. (If you need a single domain for the app, that's a sign you're doing something wrong.)
 
 ## Execution structure
 
