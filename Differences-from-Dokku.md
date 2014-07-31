@@ -1,6 +1,6 @@
 The following is an in-depth guide to the differences between Plushu and Dokku.
 
-See [[Rosetta Stone]] for a quick reference including some of the more trivial differences.
+See [[Dokku Rosetta Stone]] for a quick reference including some of the more trivial differences.
 
 ## Project structure
 
