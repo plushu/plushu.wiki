@@ -26,6 +26,20 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
   - Dedicated plugin for proper logging (may reach out to another plugin for specifically logging apps).
   - See https://github.com/plushu/plushu-apps/issues/1
 
+## Heroku-parity plugins
+
+- plushu/plushu-releases
+  - Saves old app releases for rollback.
+- plushu/plushu-fork
+  - Clones an app.
+- plushu/plushu-certs
+  - Manages app certificates.
+- plushu/plushu-keys
+  - Manages authentication keys.
+  - This would be added to core were there not equally reasonable advanced alternative authorized_keys management strategies for multi-user ecosystems
+- plushu/plushu-auth, plushu/plushu-sharing, plushu/plushu-members, plushu/plushu-orgs
+  - Potential multi-user-ecosystem plugins.
+
 ## Meta-Package plugins
 
 - plushu/plushu-dokku
