@@ -1,4 +1,4 @@
-Note that this is a **quick reference sheet** for the loosely-analogous differences between [Dokku][] and Plushu, **not** a series of find-and-replace rules. You should understand the differences in semantics before trying to translate from one to another.
+Note that this is a **quick reference sheet** for the loosely-analogous differences between the Heroku Toolbelt, [Dokku][] and Plushu, **not** a series of find-and-replace rules. You should understand the differences in semantics before trying to translate from one to another.
 
 [Dokku]: https://github.com/progrium/dokku
 
@@ -6,12 +6,12 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 
 ## Commands
 
-| dokku | plushu |
-| --- | --- |
-| `git clone $plugin && dokku plugins-install` | `plushu install $plugin` |
-| `dokku url` | `plushu domains:all` |
-| `dokku config --shell` | `plushu config` |
-| `dokku config` | `plushu config:pretty` |
+| heroku | dokku | plushu |
+| --- | --- | --- |
+| *(none)* `git clone $plugin && dokku plugins-install` | `plushu install $plugin` |
+| `heroku domains` | `dokku url` | `plushu domains:all` |
+| `heroku config --shell` | `dokku config --shell` | `plushu config` |
+| `heroku config` | `dokku config` | `plushu config:pretty` |
 
 ## Variables and Locations
 
