@@ -4,12 +4,19 @@ Note that this is a **quick reference sheet** for the loosely-analogous differen
 
 See [[Differences from Dokku]] for the full rundown of differences between the two.
 
+## Commands
+
 | dokku | plushu |
 | --- | --- |
 | `git clone $plugin && dokku plugins-install` | `plushu install $plugin` |
 | `dokku url` | `plushu domains:all` |
 | `dokku config --shell` | `plushu config` |
 | `dokku config` | `plushu config:pretty` |
+
+## Variables and Locations
+
+| dokku | plushu |
+| --- | --- |
 | `$DOKKU_ROOT` | `$PLUSHU_ROOT` |
 | `$DOKKU_TRACE` | `$PLUSHU_TRACE` |
 | `$PLUGIN_PATH` | `$PLUSHU_ROOT/plugins` |
@@ -19,3 +26,12 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 | `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_ROOT/apps/$app/config.env` |
 | `$DOKKU_ROOT/tls` (newer versions)<br>`$DOKKU_ROOT/ssl` (older versions) | `$PLUSHU_ROOT/ssl` |
 | `$DOKKU_ROOT/$APP/tls` (newer versions)<br>`$DOKKU_ROOT/$APP/ssl` (older versions) | `$PLUSHU_ROOT/apps/$app/ssl` |
+
+## Hooks
+
+Dokku implements some hook-like behaviors with commands. See [[Differences from Dokku#execution structure]] for the differences between how Dokku and Plushu execute plugins.
+
+| Dokku command | Plushu hook |
+| --- | --- |
+| `pluginhook post-deploy` | `vhost` (usual post-deploy)<br>`deploy/99` (actual post-deploy) |
+| `pluginhook post-deploy` | `vhost` (usual post-deploy)<br>`deploy/99` (actual post-deploy) |
