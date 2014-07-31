@@ -17,5 +17,5 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 | `pluginhook` | `$PLUSHU_ROOT/lib/runhook` |
 | `$DOKKU_ROOT/$APP` | `$PLUSHU_ROOT/apps/$app` (for app config files)<br>`$PLUSHU_ROOT/repos/$app` (for Git repo) |
 | `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_ROOT/apps/$app/config.env` |
-| `$DOKKU_ROOT/tls` (newer versions of Dokku) | `$PLUSHU_ROOT/ssl` |
-| `$DOKKU_ROOT/$APP/tls` (newer versions of Dokku) | `$PLUSHU_ROOT/apps/$app/ssl` |
+| `$DOKKU_ROOT/tls` (newer versions)<br>`$DOKKU_ROOT/ssl` (older versions) | `$PLUSHU_ROOT/ssl` |
+| `$DOKKU_ROOT/$APP/tls` (newer versions)<br>`$DOKKU_ROOT/$APP/ssl` (older versions) | `$PLUSHU_ROOT/apps/$app/ssl` |
