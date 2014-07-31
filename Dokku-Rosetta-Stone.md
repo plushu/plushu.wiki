@@ -24,6 +24,8 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 | `pluginhook` | `$PLUSHU_ROOT/lib/runhook` |
 | `$DOKKU_ROOT/$APP` | `$PLUSHU_ROOT/apps/$app` (for app config files)<br>`$PLUSHU_ROOT/repos/$app` (for Git repo) |
 | `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_ROOT/apps/$app/config.env` |
+| `$DOKKU_ROOT/$APP/URL` | `<("$PLUSHU_ROOT/plugins/app-name-domain/hooks/apps-domains" "$app")` **(just kidding, never actually do this)** |
+| `$DOKKU_ROOT/$APP/CONTAINER` | `$PLUSHU_ROOT/apps/$app/proc/web.cid` |
 | `$DOKKU_ROOT/tls` (newer versions)<br>`$DOKKU_ROOT/ssl` (older versions) | `$PLUSHU_ROOT/ssl` |
 | `$DOKKU_ROOT/$APP/tls` (newer versions)<br>`$DOKKU_ROOT/$APP/ssl` (older versions) | `$PLUSHU_ROOT/apps/$app/ssl` |
 
@@ -33,5 +35,7 @@ Dokku implements some hook-like behaviors with commands. See [[Differences from 
 
 | Dokku command | Plushu hook |
 | --- | --- |
-| `pluginhook post-deploy` | `vhost` (usual post-deploy)<br>`deploy/99` (actual post-deploy) |
-| `pluginhook post-deploy` | `vhost` (usual post-deploy)<br>`deploy/99` (actual post-deploy) |
+| `dokku build` | `build` |
+| `dokku release` | `release` |
+| `dokku deploy` | `deploy` |
+| `pluginhook post-deploy` | `vhost` (what post-deploy is used for in Dokku)<br>`deploy/99` (literal post-deploy) |
