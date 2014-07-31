@@ -6,7 +6,7 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 
 ## Commands
 
-Also compared are the commands from the Heroku Toolbelt. dokku commands dealing with plugins are performed as root with `/var/lib/dokku/plugins` as the working directory.
+Also compared are the commands from the Heroku Toolbelt. Dokku commands dealing with plugins are performed as root with `/var/lib/dokku/plugins` as the working directory.
 
 | heroku | dokku | plushu |
 | --- | --- | --- |
