@@ -9,11 +9,11 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
 
 - plushu/plushu-cavanagh
   - Container App Virtualization Applying Nginx As Global Host
-  - Runs an Nginx container as a virtual host interface for locally-running [[App Container]]s.
+  - Runs an Nginx container (stuartpb/cavanagh) as a virtual host interface for locally-running [[App Container]]s.
   - Fancy-pants name because, at this point, it's getting hard to have short, descriptive names to describe differences.
-- plushu/plushu-ianblack
+- stuartpb/plushu-ianblack
   - Interface Applying Node.js By Linking Application Container Kvolumes
-  - Runs a Node.js app in a container as a virtual host interface for locally-running [[App Container]]s.
+  - Runs a Node.js app in a container (stuartpb/ianblack) as a virtual host interface for locally-running [[App Container]]s.
 - plushu/plushu-apps
   - Implements `delete`, `run`, `url`, and `logs` subcommands for interacting with apps and app containers.
 - plushu/plushu-addons
@@ -25,6 +25,9 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
 - plushu/plushu-logs
   - Dedicated plugin for proper logging (may reach out to another plugin for specifically logging apps).
   - See https://github.com/plushu/plushu-apps/issues/1
+- plushu/plushu-checking-start-web-deploy
+  - Deploy with a pre-check and timed failover a la https://github.com/broadly/dokku
+  - Testing, waiting, and deploying might be factored into multiple plugins
 
 ## Heroku-parity plugins
 
