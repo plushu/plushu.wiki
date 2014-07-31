@@ -8,7 +8,7 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 
 | heroku | dokku | plushu |
 | --- | --- | --- |
-| *(none)* `git clone $plugin && dokku plugins-install` | `plushu install $plugin` |
+| *(none)* | `git clone $plugin && dokku plugins-install` | `plushu install $plugin` |
 | `heroku domains` | `dokku url` | `plushu domains:all` |
 | `heroku config --shell` | `dokku config --shell` | `plushu config` |
 | `heroku config` | `dokku config` | `plushu config:pretty` |
