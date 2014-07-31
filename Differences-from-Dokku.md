@@ -1,4 +1,6 @@
-The following is an exhaustive list of differences between plushu and Dokku.
+The following is an in-depth guide to the differences between Plushu and Dokku.
+
+See [[Dokku Rosetta Stone]] for a quick reference including some of the more trivial differences.
 
 ## Project structure
 
@@ -85,8 +87,3 @@ The following is an exhaustive list of differences between plushu and Dokku.
 
 [sshcommand]: https://github.com/progrium/sshcommand
 [pluginhook]: https://github.com/progrium/pluginhook
-
-## Name/variable differences
-
-- Names that start with "dokku" or "DOKKU_" in Dokku start with "plushu" or "PLUSHU_" in plushu.
-- plushu does not have a PLUGIN_PATH variable (plugins are expected to be in $PLUSHU_ROOT/plugins).
