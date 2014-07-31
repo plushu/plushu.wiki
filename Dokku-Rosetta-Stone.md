@@ -6,13 +6,13 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 
 ## Commands
 
-Also compared are the commands from the Heroku Toolbelt.
+Also compared are the commands from the Heroku Toolbelt. dokku commands dealing with plugins are performed as root with `/var/lib/dokku/plugins` as the working directory.
 
 | heroku | dokku | plushu |
 | --- | --- | --- |
-| `heroku plugins:install <url>` | `git clone <url> /var/lib/plushu/plugins/<plugin> && dokku plugins-install` | `plushu plugins:install <url>` |
-| `heroku plugins:uninstall <plugin>` | `cd /var/lib/dokku/plugins && rm -rf <plugin>` | `plushu plugins:uninstall <plugin>` |
-| `heroku plugins:update [plugin]` | `GIT_DIR=/var/lib/dokku/plugins/<plugin> git pull` | `plushu plugins:update <plugin>` |
+| `heroku plugins:install <url>` | `git clone <url> <plugin> && dokku plugins-install` | `plushu plugins:install <url>` |
+| `heroku plugins:uninstall <plugin>` | `rm -rf <plugin>` | `plushu plugins:uninstall <plugin>` |
+| `heroku plugins:update [plugin]` | `GIT_DIR=<plugin> git pull` | `plushu plugins:update <plugin>` |
 | `heroku domains` | `dokku url` | `plushu domains:all` |
 | `heroku config --shell` | `dokku config --shell` | `plushu config` |
 | `heroku config` | `dokku config` | `plushu config:pretty` |
