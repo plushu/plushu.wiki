@@ -1,10 +1,12 @@
-Note that this is a **quick reference sheet** for the loosely-analogous differences between the Heroku Toolbelt, [Dokku][] and Plushu, **not** a series of find-and-replace rules. You should understand the differences in semantics before trying to translate from one to another.
+Note that this is a **quick reference sheet** for the loosely-analogous differences between [Dokku][] and Plushu, **not** a series of find-and-replace rules. You should understand the differences in semantics before trying to translate from one to another.
 
 [Dokku]: https://github.com/progrium/dokku
 
 See [[Differences from Dokku]] for the full rundown of differences between the two.
 
 ## Commands
+
+Also compared are the commands from the Heroku Toolbelt.
 
 | heroku | dokku | plushu |
 | --- | --- | --- |
