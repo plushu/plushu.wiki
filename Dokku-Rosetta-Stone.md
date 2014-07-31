@@ -10,7 +10,9 @@ Also compared are the commands from the Heroku Toolbelt.
 
 | heroku | dokku | plushu |
 | --- | --- | --- |
-| *(none)* | `git clone $plugin && dokku plugins-install` | `plushu install $plugin` |
+| `heroku plugins:install <url>` | `git clone <url> /var/lib/plushu/plugins/<plugin> && dokku plugins-install` | `plushu plugins:install <url>` |
+| `heroku plugins:uninstall <plugin>` | `cd /var/lib/dokku/plugins && rm -rf <plugin>` | `plushu plugins:uninstall <plugin>` |
+| `heroku plugins:update [plugin]` | `GIT_DIR=/var/lib/dokku/plugins/<plugin> git pull` | `plushu plugins:update <plugin>` |
 | `heroku domains` | `dokku url` | `plushu domains:all` |
 | `heroku config --shell` | `dokku config --shell` | `plushu config` |
 | `heroku config` | `dokku config` | `plushu config:pretty` |
