@@ -38,3 +38,8 @@ This line sets the script to output a trace of every command executed, for debug
 Except for assignment, variables in Plushu are *always* quoted unless whitespace splitting or globbing is *explicitly needed*.
 
 Even if a variable will never have a value with whitespace or glob characters, it is still quoted, for consistency. Also, you never know when some outside factor will break your assumptions about the "expected" value (see [stuartpb/dokku-rethinkdb-plugin#4](https://github.com/stuartpb/dokku-rethinkdb-plugin/issues/4), where an unexpected `"<no value>"` resulted in a check against both `"<no"` and `"value>"`).
+
+## Echo
+
+Plushu only uses `echo` to output messages, never variables (see https://github.com/plushu/plushu/issues/22 for the history and reasoning for this).
+Plushu uses Bash herestrings to pass a variable to a command via stdin (rather than piping a command), and `printf '%s\n'` to output a variable to stdout or a file.
