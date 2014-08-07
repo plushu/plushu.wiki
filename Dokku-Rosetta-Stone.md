@@ -24,7 +24,7 @@ Also compared are the commands from the Heroku Toolbelt. Dokku commands dealing 
 | `$DOKKU_ROOT` | `$PLUSHU_ROOT` |
 | `$DOKKU_TRACE` | `$PLUSHU_TRACE` |
 | `$PLUGIN_PATH` | `$PLUSHU_ROOT/plugins` |
-| `$(sed "s#^$PLUGIN_PATH/(.*?)/[^/]\$"'#\1#' <<<"$0") | `$PLUSHU_PLUGIN_NAME` |
+| `$(sed "s#^$PLUGIN_PATH/(.*?)/[^/]\$"'#\1#' <<<"$0")` | `$PLUSHU_PLUGIN_NAME` |
 | `pluginhook` | `$PLUSHU_ROOT/lib/runhook` |
 | `$DOKKU_ROOT/$APP` | `$PLUSHU_ROOT/apps/$app` (for app config files)<br>`$PLUSHU_ROOT/repos/$app` (for Git repo) |
 | `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_ROOT/apps/$app/config.env` |
