@@ -41,6 +41,17 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
 - plushu/plushu-auth, plushu/plushu-sharing, plushu/plushu-members, plushu/plushu-orgs
   - Potential multi-user-ecosystem plugins.
 
+## Random name generation plugins
+
+These enable `apps:create` without an app name: without any installed, this is an error case
+
+- plushu/plushu-pwgen-randomname
+  - Requires pwgen, uses `pwgen -A0N1`
+- plushu/plushu-dict-words-randomname
+  - Requires /usr/dict/words, pulls random words from it
+- plushu/plushu-numbers-randomname
+  - Uses random numbers as names.
+
 ## Meta-Package plugins
 
 - plushu/plushu-dokku
@@ -67,5 +78,6 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
     - plushu/plushu-deploy-runlocal
     - plushu/plushu-nginx-vhost
     - plushu/plushu-config
-    - plushu/plushu-backup
+    - ~~plushu/plushu-backup~~ screw the backup plugin
     - plushu/plushu-apps
+    - plushu/plushu-addons
