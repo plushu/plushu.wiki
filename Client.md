@@ -21,4 +21,4 @@ ssh plushu example:echo "Hello World!"
 
 ## pluchu
 
-See https://github.com/pluchu/pluchu
+See https://github.com/plushu/pluchu
