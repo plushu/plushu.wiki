@@ -41,6 +41,6 @@ Dokku implements some hook-like behaviors with commands. See [[Differences from 
 | `dokku build` | `build-app` |
 | `dokku release` | `release-app` |
 | `dokku deploy` | `deploy-app` |
-| `pluginhook docker-args` | `run-app-docker-args` |
+| `pluginhook docker-args` | `run-app-docker-opts` |
 | `pluginhook post-deploy` | `vhost-app` (what post-deploy is used for in Dokku)<br>`deploy-app/99` (literal post-deploy) |
 | `pluginhook install` | *install is not a hook* |
