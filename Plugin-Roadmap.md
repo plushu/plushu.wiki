@@ -33,8 +33,6 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
 
 - plushu/plushu-releases
   - Saves old app releases for rollback.
-- plushu/plushu-fork
-  - Clones an app.
 - plushu/plushu-certs
   - Manages app certificates.
 - plushu/plushu-keys
@@ -58,3 +56,16 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
     - plushu/plushu-backup
     - plushu/plushu-apps
   - If you need compatibility with plugins developed for Dokku, plushu/plushu-dokku-plugins-plugin should be installed separately.
+
+- plushu/plushu-dokku
+  - Installs all of:
+    - plushu/plushu-docker
+    - plushu/plushu-git (*not* the hooking one, that's currently the key difference)
+    - plushu/plushu-git-receive-app
+    - plushu/plushu-buildstep
+    - plushu/plushu-release-env
+    - plushu/plushu-deploy-runlocal
+    - plushu/plushu-nginx-vhost
+    - plushu/plushu-config
+    - plushu/plushu-backup
+    - plushu/plushu-apps
