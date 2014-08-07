@@ -17,7 +17,7 @@ Also compared are the commands from the Heroku Toolbelt. Dokku commands dealing 
 | `heroku config --shell -a <app>` | `dokku config --shell <app>` | `plushu config <app>` |
 | `heroku config -a <app>` | `dokku config <app>` | `plushu config:pretty <app>` |
 | `heroku fork -a <srcapp> <destapp>` | *none* | `plushu apps:fork <srcapp> <destapp>` |
-| `heroku apps:open -a <app> | `xdg-open $(dokku url <app>)` | `xdg-open $(plushu domains:link <app> | head -n 1)` |
+| `heroku apps:open -a <app> | `xdg-open $(dokku url <app>)` | <code>xdg-open $(plushu domains:link &lt;app&gt; &#124; head -n 1)</code> |
 
 ## Variables and Locations
 
