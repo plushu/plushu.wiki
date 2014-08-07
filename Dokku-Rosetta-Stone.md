@@ -14,7 +14,7 @@ Also compared are the commands from the Heroku Toolbelt. Dokku commands dealing 
 | `heroku plugins:uninstall <plugin>` | `rm -rf <plugin>` | `plushu plugins:uninstall <plugin>` |
 | `heroku plugins:update [plugin]` | `GIT_DIR=<plugin> git pull` | `plushu plugins:update <plugin>` |
 | `heroku domains -a <app>` | `dokku url <app>` | `plushu domains:all <app>` |
-| `heroku config --shell -a <app>` | `dokku config --shell <app>` | `plushu config` |
+| `heroku config --shell -a <app>` | `dokku config --shell <app>` | `plushu config <app>` |
 | `heroku config -a <app>` | `dokku config <app>` | `plushu config:pretty <app>` |
 | `heroku fork -a <srcapp> <destapp>` | *none* | `plushu apps:fork <srcapp> <destapp>` |
 
