@@ -7,10 +7,9 @@
 
 App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-docker.
 
-- plushu/plushu-cavanagh
+- plushu/plushu-nginx (container version)
   - Container App Virtualization Applying Nginx As Global Host
-  - Runs an Nginx container (stuartpb/cavanagh) as a virtual host interface for locally-running [[App Container]]s.
-  - Fancy-pants name because, at this point, it's getting hard to have short, descriptive names to describe differences.
+  - Runs Nginx in a container - uses configs that are compatible with the current nginx plugindifferences.
 - stuartpb/plushu-ianblack
   - Interface Applying Node.js By Linking Application Container Kvolumes
   - Runs a Node.js app in a container (stuartpb/ianblack) as a virtual host interface for locally-running [[App Container]]s.
@@ -48,7 +47,7 @@ These enable `apps:create` without an app name: without any installed, this is a
 - plushu/plushu-pwgen-randomname
   - Requires pwgen, uses `pwgen -A0N1`
 - plushu/plushu-dict-words-randomname
-  - Requires /usr/dict/words, pulls random words from it
+  - Requires /usr/share/dict/words, pulls random words from it
 - plushu/plushu-numbers-randomname
   - Uses random numbers as names.
 
