@@ -2,7 +2,7 @@ The following is an in-depth guide to the implementation differences between Plu
 
 See [[Dokku Rosetta Stone]] for a quick reference including some of the more trivial differences.
 
-See the [Plusku Differences from Dokku](https://github.com/plushu/plusku/wiki/Differences-from-Dokku/) page for differences from Docker in the way Plushu plugins handle apps.
+See the [Plusku Differences from Dokku](https://github.com/plushu/plusku/wiki/Differences-from-Dokku/) page for differences from Dokku in the way Plushu plugins handle apps.
 
 ## Project structure
 
