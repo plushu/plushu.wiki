@@ -68,10 +68,10 @@ These enable `apps:create` without an app name: without any installed, this is a
     - plushu/plushu-apps
   - If you need compatibility with plugins developed for Dokku, plushu/plushu-dokku-plugins-plugin should be installed separately.
 
-- plushu/plushu-dokku
+- plushu/plushu-plusku
   - Installs all of:
     - plushu/plushu-docker
-    - plushu/plushu-git (*not* the hooking one, that's currently the key difference)
+    - plushu/plushu-git (*not* the hooking one, this is one of the key differences)
     - plushu/plushu-git-receive-app
     - plushu/plushu-buildstep
     - plushu/plushu-release-env
