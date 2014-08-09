@@ -41,6 +41,10 @@ Plushu allows hooks to be optionally numbered when their behaviors rely on hooks
 | `pluginhook post-release` | `release-app` |
 | `pluginhook pre-deploy` | `pre-deploy-app` |
 | `dokku deploy` | `deploy-app` |
-| `pluginhook post-deploy` | `vhost-app` (what post-deploy is used for in Dokku)<br> Literal post-deploy behaviors can be accomplished with a numbered `deploy-app` hook |
+| `pluginhook post-deploy` | `vhost-app` (see below) |
 | `pluginhook docker-args` | `run-app-docker-opts` |
 | `pluginhook install` | *install is not a hook* |
+
+## `post-deploy` and `vhost-app`
+
+Dokku uses `post-deploy` as the hook to configure virtual hosting for Nginx. In Plushu, this behavior has its own `vhost-app` hook. Behaviors that *should* come after the deployment of an app can be performed by using a numbered `deploy-app` hook.
