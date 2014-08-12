@@ -46,4 +46,4 @@ Plushu uses Bash herestrings to pass a variable to a command via stdin (rather t
 
 ## Tests
 
-All tests use the `[[` builtin "extended test" construction. Comparison tests use "==" rather than "=".
+All tests use the `[[` builtin "extended test" construction. Comparison tests use "==" (as used for comparison in virtually every other language) rather than "=" (which is easily confused with the assignment operator).
