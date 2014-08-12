@@ -43,3 +43,7 @@ Even if a variable will never have a value with whitespace or glob characters, i
 
 Plushu only uses `echo` to output messages, never variables (see https://github.com/plushu/plushu/issues/22 for the history and reasoning for this).
 Plushu uses Bash herestrings to pass a variable to a command via stdin (rather than piping a command), and `printf '%s\n'` to output a variable to stdout or a file.
+
+## Tests
+
+All tests use the `[[` builtin "extended test" construction. Comparison tests use "==" rather than "=".
