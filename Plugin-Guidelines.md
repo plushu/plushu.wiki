@@ -2,7 +2,7 @@
 
 Plushu plugins are meant to be glue between other system components. If you're doing something that merits a creative name, you should make it separate to Plushu and then create a Plushu plugin that hooks into it (possibly via a Docker container).
 
-Plugin names should simply, but unambiguously, describe what they provide (if they provide a command and/or set of subcommands, the name should be the command/set's name). `plushu-git-receive-warn-no-master` is pretty much the longest plugin name that could have any hope of being considered reasonable: past that, and you're probably making something too complicated to be a plugin by itself (consider starting a separaet proejct for it and gluing to it with a lightweight Plushu plugin).
+Plugin names should simply, but unambiguously, describe what they provide (if they provide a command and/or set of subcommands, the name should be the command/set's name). `plushu-git-receive-warn-no-master` is pretty much the longest plugin name that could have any hope of being considered reasonable: past that, and you're probably making something too complicated to be a plugin by itself (consider starting a separate project for it and gluing to it with a lightweight Plushu plugin).
 
 Similarly, Plushu plugin repo names should be prefixed with `plushu-` (it gets stripped off when installing), and Plushu projects that are *not* plugins should *not* be `plushu-` prefixed.
 
