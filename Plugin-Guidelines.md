@@ -10,6 +10,20 @@ For tasks that involve modifications to the system and its environment, plushu p
 
 The origins of this dichotomy come from needing root permissions for most system modifications (like adding startup scripts or user groups), but it is carried through for other tasks that the plushu user could technically do as well (specifically, installing dependency plugins).
 
+## Commands
+
+Plugins should make their commands available via a `command` script or `subcommands`.
+
+Plugins should use a "commands" Bash script (the file gets [sourced](http://www.gnu.org/software/bash/manual/bashref.html#Bourne-Shell-Builtins) from Bash, not executed) to implement multiple commands that are not namespaced to the plugin, *if they have a very good reason to do so.* (For instance, plushu-git uses `commands` to provide the three Git commands allowed by git-shell.) Note that `commands` scripts are not sourced if an a plugin provides a `command` or `subcommands` script that handles the command.
+
+Plugins should use a "pre-commands" Bash script (which, like `commands`, gets sourced and not executed) to make changes to or override aspects of Plushu's handling of plugin commands and subcommands, again, *only if they have a very good reason to do so.*
+
+Plugins can also use `pre-commands` to intercept a specific command and wrap/hook its behavior: this should be taken as a sign that the plugin whose command is being intercepted is probably missing a call to `plushook` where it needs one, and the addition of that appropriate hook  should be proposed to that plugin's maintainers instead.
+
+If a `commands` or `pre-commands` script handles the command, it should export (not just set, so plushook calls will see it) a string as `PLUSHU_COMMAND_HANDLED` (preferably to the name of the command that was handled). This stops Plushu from running the next phases of command handling (looking up `command` or `subcommands` scripts and/or sourcing `commands` scripts) and inhibits the error message that comes up when a command is not found.
+
+`commands` and `pre-commands` are executed in a similar order to hooks (numbered pre-commands, numberless pre-commands, numberless commands, numbered commands), except that a matching `command` or `subcommands` script will preempt the execution of `commands` scripts.
+
 ## File structure
 
 At runtime, plugins should store data in a directory under $PLUSHU_ROOT.
