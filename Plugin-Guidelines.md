@@ -20,6 +20,20 @@ For tasks that involve modifications to the system and its environment, plushu p
 
 The origins of this dichotomy come from needing root permissions for most system modifications (like adding startup scripts or user groups), but it is carried through for other tasks that the plushu user could technically do as well (specifically, installing dependency plugins).
 
+## Options
+
+Pre-command options are **global options** that are meant to apply to **all commands**. Plugins should **only** use `pre-opts`, `long-opts`, or `short-opts` to handle pre-command options for **other plugins**. Any options to your own plugins should be handled **by that plugin's commands**, as options that come *after* the command.
+
+Option scripts should check that "$1" is of a format that applies to their plugin (as it's possible the option may be stripped by another plugin's script - you may want to emit a warning in that case).
+
+Short options that only listen for a single character (ie. a flag) should re-set the option with only their character removed, if there are more characters in the option:
+
+```bash
+set -- "-${1:2}" "${@:2}"
+```
+
+Options should be ready to encounter their option multiple times, either overwriting or adding to previous invocations of the option.
+
 ## Commands
 
 Plugins should make their commands available via a `command` script or `subcommands`.
