@@ -18,12 +18,8 @@ A suite of Plushu plugins that provide an app ecosystem akin to Dokku.
 
 The directory to which Plushu is installed, /home/plushu by default.
 
-## New terms under consideration
-
-### plushook
+## plushook
 
 The script that runs hook scripts across Plushu plugins.
 
-### plusource
-
-A directory within a plugin containing scripts to run after `plushu` has initialized, but before `plushu` handles commands.
+In developer discussions, "plushook" is sometimes used as a verb to mean "using plushook to call a hook in all plugins".
