@@ -32,7 +32,7 @@ Short options that only listen for a single character (ie. a flag) should re-set
 set -- "-${1:2}" "${@:2}"
 ```
 
-(This filtering will technically make it valid to combine a long option into a list of short option flags, like `-t-app myapp` instead of `-t --app myapp`. However, on top of being bizarre to read, this is also very fragile. The given example relies on assumptions about the current and future syntax / behavior specificities of `-t` - trying this trick as `-a-trace` would result in an app name of `-trace`. In conclusion, you should **never do this**.)
+(This filtering will technically make it valid to combine a long option into a list of short option flags, like `-t-app myapp` instead of `-t --app myapp`. However, on top of being bizarre to read, this is also very fragile. The given example relies on assumptions about the current and future syntax / behavior specificities of `-t` - trying this trick as `-a-trace myapp` would result in an app name of `-trace` and a command of `myapp`. In conclusion, even though it's sometimes possible, you should **never truck a long-opt into a short-opts argument**.)
 
 Options should be ready to encounter their option multiple times, either overwriting or adding to previous invocations of the option.
 
