@@ -45,6 +45,10 @@ Plushu allows hooks to be optionally numbered when their behaviors rely on hooks
 | `pluginhook docker-args` | `run-app-docker-opts` |
 | `pluginhook install` | *install is not a hook* |
 
-## `post-deploy` and `vhost-app`
+### build-app-tar and build-app-dir
+
+App source receiving modules will use one of build-app-tar or build-app-dir depending on which better suits the mechanism by which they unpack their received source. For git-apps, if the Git repo does not use submodules and the `BUILD_KEEP_GIT_DIR` variable is not set), the commit will be passed to build-app-tar from `git archive`: otherwise, it will be cloned, and the directory it is cloned to will be passed to build-app-dir.
+
+### `post-deploy` and `vhost-app`
 
 Dokku uses `post-deploy` as the hook to configure virtual hosting for Nginx. In Plushu, this behavior has its own `vhost-app` hook. Behaviors that *should* come after the deployment of an app can be performed by using a numbered `deploy-app` hook.
