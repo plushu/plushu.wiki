@@ -33,9 +33,9 @@ Plushu allows hooks to be optionally numbered when their behaviors rely on hooks
 
 | Dokku command | Plushu hook |
 | --- | --- |
-| `pluginhook pre-build` | `pre-build-app` |
-| `dokku build` | `build-app` |
-| `pluginhook post-build` | `build-app` |
+| `pluginhook pre-build` | `pre-build-app-tar` or `pre-build-app-dir` |
+| `dokku build` | `build-app-tar` |
+| `pluginhook post-build` | `build-app-tar` or `build-app-dir` |
 | `pluginhook pre-build` | `pre-release-app` |
 | `dokku release` | `release-app` |
 | `pluginhook post-release` | `release-app` |
