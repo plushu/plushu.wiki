@@ -18,7 +18,7 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 | `$DOKKU_TRACE` | `$PLUSHU_TRACE` |
 | `$PLUGIN_PATH` | `$PLUSHU_ROOT/plugins` |
 | `$(sed "s#^$PLUGIN_PATH/(.*?)/[^/]\$"'#\1#' <<<"$0")` | `$PLUSHU_PLUGIN_NAME` |
-| `pluginhook` | `$PLUSHU_ROOT/lib/runhook` |
+| `pluginhook` | `$PLUSHU_ROOT/lib/plushook` |
 | `$DOKKU_ROOT/$APP` | `$PLUSHU_ROOT/apps/$app` (for app config files)<br>`$PLUSHU_ROOT/repos/$app` (for Git repo) |
 | `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_ROOT/apps/$app/config.env` |
 | `$DOKKU_ROOT/$APP/CONTAINER` | `$PLUSHU_ROOT/apps/$app/proc/web.cid` |
