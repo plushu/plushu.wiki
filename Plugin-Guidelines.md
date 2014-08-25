@@ -56,6 +56,12 @@ At runtime, plugins should store data in a directory under $PLUSHU_ROOT.
 
 Plugins should use $PLUSHU_PLUGIN_NAME to refer to themselves. This allows the plugin to be installed under a different name and still operate correctly.
 
+## Hooking
+
+Plugins should make any component of their actions that another plugin may want to hook into available with a named hook. If other plugins need to do something before and after, the plugin should do its own task by including a script for the hook itself. (If a plugin needs more information that isn't being made available to the hook, that's a sign that something's poorly factored.)
+
+Hooks encapsulate an *entire* task, not just the steps before or after it. You should never have a "post-something" hook in Plushu.
+
 ## Interoperation
 
-Plugins should call out to functionality in other plugins with a named hook via $PLUSHU_ROOT/lib/runhook. Plugins should *never* specifically look for something in another plugin (except for checking for the presence of dependencies in installation).
+Plugins should call out to functionality in other plugins with a named hook via $PLUSHU_ROOT/lib/plushook. Plugins should *never* specifically look for something in another plugin (except for checking for the presence of dependencies in installation).
