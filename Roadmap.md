@@ -1,8 +1,7 @@
-- stuartpb/plushu-plusku-node-vhost
-  - Experimental Nginx alternative that reads the apps directory directly and provides vhosting accordingly
-  - Runs a Node.js app in a container (stuartpb/plusku-node-vhost) as a virtual host interface for locally-running [[App Container]]s.
-- plushu/plushu-apps
-  - Implements `delete`, `run`, `url`, and `logs` subcommands for interacting with apps and app containers.
+## Planned plugins
+
+### App ecosystem
+
 - plushu/plushu-addons
   - Provides a system for running concurrent, attached services for an app.
   - Depends on plushu/plushu-docker
@@ -16,7 +15,7 @@
   - Deploy with a pre-check and timed failover a la https://github.com/broadly/dokku
   - Testing, waiting, and deploying might be factored into multiple plugins
 
-## Heroku-parity plugins
+### Heroku-parity plugins
 
 - plushu/plushu-releases
   - Saves old app releases for rollback.
@@ -28,7 +27,7 @@
 - plushu/plushu-auth, plushu/plushu-sharing, plushu/plushu-members, plushu/plushu-orgs
   - Potential multi-user-ecosystem plugins.
 
-## Random name generation plugins
+### Random name generation plugins
 
 These enable `apps:create` without an app name: without any installed, this is an error case
 
