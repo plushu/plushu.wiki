@@ -1,15 +1,3 @@
-## Dependency / Integration plugins
-
-- plushu/plushu-dokku-plugins-plugin
-  - Emulates Dokku environment for Dokku plugins to the best of its ability.
-
-## App Ecosystem plugins
-
-App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-docker.
-
-- plushu/plushu-nginx (container version)
-  - Container App Virtualization Applying Nginx As Global Host
-  - Runs Nginx in a container - uses configs that are compatible with the current nginx plugindifferences.
 - stuartpb/plushu-plusku-node-vhost
   - Experimental Nginx alternative that reads the apps directory directly and provides vhosting accordingly
   - Runs a Node.js app in a container (stuartpb/plusku-node-vhost) as a virtual host interface for locally-running [[App Container]]s.
@@ -44,7 +32,7 @@ App ecosystem plugins that deal with [[App Container]]s depend on plushu/plushu-
 
 These enable `apps:create` without an app name: without any installed, this is an error case
 
-- plushu/plushu-pwgen-randomname
+- plushu/plushu-pwgen-word-randomname
   - Requires pwgen, uses `pwgen -A0N1`
 - plushu/plushu-dict-words-randomname
   - Requires /usr/share/dict/words, pulls random words from it
