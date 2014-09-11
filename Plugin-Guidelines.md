@@ -22,7 +22,7 @@ The origins of this dichotomy come from needing root permissions for most system
 
 ## Profiles
 
-Profiles should **only** export variables for directories managed by that plugin. Any other functionality meant to alter `plushu`'s behavior must be implemented in a `pre-opts`, `pre-commands`, or `commands` script.
+Profile scripts should **only** export variables for directories managed by that plugin. Any other functionality meant to alter `plushu`'s behavior must be implemented in a `pre-opts`, `pre-commands`, or `commands` script.
 
 ## Options
 
