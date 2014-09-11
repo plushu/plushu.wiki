@@ -30,6 +30,14 @@ A suite of Plushu plugins that provide an app ecosystem akin to Dokku.
 
 The directory to which Plushu is installed, /home/plushu by default.
 
+## $PLUSHU_DIR
+
+The root for plugins to use for their configuration. The key difference between this and $PLUSHU_ROOT (which is this variable's initial value) is that super-plugins may change the value of $PLUSHU_DIR, so anything that is specific to *an instance* of a plugin should be defined on a basis of $PLUSHU_DIR; anything that must be local to *the entire Plushu installation* (eg. something that applies system-wide) should use $PLUSHU_ROOT.
+
+## $PLUSHU_PLUGINS_DIR
+
+The directory for plugins. This should be equivalent to $PLUSHU_DIR/plugins.
+
 ## plushook
 
 The script that runs hook scripts across Plushu plugins.
