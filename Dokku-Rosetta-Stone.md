@@ -29,7 +29,7 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 
 Dokku implements some hook-like behaviors with commands. See [[Differences from Dokku#execution structure]] for the differences between how Dokku and Plushu execute plugins.
 
-Plushu allows hooks to be optionally numbered when their behaviors rely on hooks being executed in a certain order. See [[Hooks]].
+Plushu plugin hook scripts use numbering to decide order within a hook's execution rather than having "pre-" or "post-" hooks. See [[Hooks]].
 
 | Dokku command | Plushu hook |
 | --- | --- |
