@@ -57,4 +57,4 @@ App source receiving modules will use one of build-app-tar or build-app-dir depe
 
 ### `post-deploy` and `vhost-app`
 
-Dokku uses `post-deploy` as the hook to configure virtual hosting for Nginx. In Plushu, this behavior has its own `vhost-app` hook. Behaviors that *should* come after the deployment of an app can be performed by using a numbered `deploy-app` hook.
+Dokku uses `post-deploy` as the hook to configure virtual hosting for Nginx. In Plushu, this behavior has its own `vhost-app` hook. Behaviors that *should* come after the deployment of an app (regardless of whether or not it will be started and vhosted on the local system) can be performed by using a numbered `deploy-app` hook.
