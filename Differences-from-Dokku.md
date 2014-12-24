@@ -24,7 +24,7 @@ See the [Plusku Differences from Dokku](https://github.com/plushu/plusku/wiki/Di
 
 - Plushu keeps all its files in the plushu root directory (/home/plushu by default), and symlinks any files that must be present elsewhere in the filesystem (eg. the man page and script in /bin).
   - Dokku copies its files into the filesystem and reads its plugins from /var/lib/dokku/plugins (although /home/dokku/plugins still exists after install).
-- Plushu, as a pattern, uses subdirectories more than Dokku.
+- Plushu, and its ecosystem of plugins, use structures with more subdirectories than Dokku.
   - Dokku frequently keeps unrelated files in the same directory as other special files with significant names.
 
 ## Style / Code conventions
