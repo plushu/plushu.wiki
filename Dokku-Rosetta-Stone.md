@@ -33,19 +33,25 @@ Plushu allows hooks to be optionally numbered when their behaviors rely on hooks
 
 | Dokku command | Plushu hook |
 | --- | --- |
-| `pluginhook pre-build` | `pre-build-app-tar` or `pre-build-app-dir` |
+| `pluginhook pre-build` | [(early)](#early-hooks) [Build hooks](#build-hooks)  |
 | `dokku build` | `build-app-tar` |
-| `pluginhook post-build` | `build-app-tar` or `build-app-dir` |
-| `pluginhook pre-build` | `pre-release-app` |
+| `pluginhook post-build` | [Build hooks](#build-hooks) |
+| `pluginhook pre-release` | [(early)](#early-hooks) `release-app` |
 | `dokku release` | `release-app` |
 | `pluginhook post-release` | `release-app` |
-| `pluginhook pre-deploy` | `pre-deploy-app` |
+| `pluginhook pre-deploy` | [Build hooks](#build-hooks) `deploy-app` |
 | `dokku deploy` | `deploy-app` |
 | `pluginhook post-deploy` | `vhost-app` (see below) |
 | `pluginhook docker-args` | `run-app-docker-opts` |
 | `pluginhook install` | *install is not a hook* |
 
-### build-app-tar and build-app-dir
+### Early hooks
+
+Usually in Plushu, you can simply number a hook script higher than another to do something before another phase of the hook (this is why Plushu doesn't have "pre-" or "post-" hooks). When you need to set your scripts to run *very* early (earlier than `0` / un-numbered scripts), rather than using negative numbers for them (as filenames that start with hyphens are prone to confusion with option arguments), you can place them in the "early-hooks" directory instead of "hooks". This being said, the granularity of Plushu hooks tends to make this a rarely-needed design choice.
+
+### Build hooks
+
+There are multiple hooks that can build an app: any plugin that has to do something before, or after, an app is built usually is more accurately tied to another part of the lifecycle, such as `receive-app` or `release-app`.
 
 App source receiving modules will use one of build-app-tar or build-app-dir depending on which better suits the mechanism by which they unpack their received source. For git-apps, if the Git repo does not use submodules and the `BUILD_KEEP_GIT_DIR` variable is not set), the commit will be passed to build-app-tar from `git archive`: otherwise, it will be cloned, and the directory it is cloned to will be passed to build-app-dir.
 
