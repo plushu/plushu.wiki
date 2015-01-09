@@ -68,6 +68,15 @@ Plugins should make any component of their actions that another plugin may want 
 
 Hooks encapsulate an *entire* task, not just the steps before or after it. You should never have a "post-something" hook in Plushu.
 
+### Numbering conventions
+
+- 05: Setting early defaults
+- 10: Initialization
+- 25: Non-destructive actions / things that have to be done before something is moved or deleted
+- 50: Operations that move or delete something
+- 75: Things that have to be done after something is moved or deleted
+- 99: Final overrides (eg. user configured environment variables in plushu-config, which should overrule any plugin's provided vars)
+
 ## Interoperation
 
 Plugins should call out to functionality in other plugins with a named hook via $PLUSHU_ROOT/lib/plushook. Plugins should *never* specifically look for something in another plugin (except for checking for the presence of dependencies in installation).
