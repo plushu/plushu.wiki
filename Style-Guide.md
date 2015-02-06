@@ -51,3 +51,7 @@ All tests use the `[[` builtin "extended test" construction. Comparison tests us
 Testing for empty or non-empty strings is done with `-z` and `-n`, respectively, rather than letting the string be tested without a flag (for essentially the same reason as why `echo` is not used for writing variables).
 
 Using an && conditional as a short test is frowned upon (with the exception of the PLUSHU_TRACE test in the header), as it can result in side-effects like [this](https://github.com/plushu/plushu-app-docker-opts/commit/29695d9ddf86fb47bf3c22ccf20620ce45adc1b4) when used as the last command of a script (which determines its exit code).
+
+## Command Substitution
+
+All command substitution should use `$()` rather than backticks. On top of being POSIX-standard and simpler to nest, `$()` constructs use the same backslash escaping rules as surrounding code. Backtick constructions have their own crazy rules about backslash escaping (see http://mywiki.wooledge.org/BashFAQ/082 and [the manual](http://www.gnu.org/software/bash/manual/bashref.html#Command-Substitution)).
