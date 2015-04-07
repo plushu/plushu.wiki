@@ -1,0 +1,1 @@
+- **[Style Guide](https://github.com/plushu/bash-style-guide)**
