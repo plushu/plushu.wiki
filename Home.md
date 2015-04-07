@@ -1,6 +1,6 @@
 Welcome to the plushu wiki!
 
-If you're looking to develop a Plushu plugin, take a look at [[Style Guide]] and [[Plugin Guidelines]].
+If you're looking to develop a Plushu plugin, take a look at the [Plushu Bash Style Guide](https://github.com/plushu/bash-style-guide) and [[Plugin Guidelines]].
 
 If you're looking to get Plushu set up for hosting apps, check out the [Plusku wiki](https://github.com/plushu/plusku/wiki).
 
