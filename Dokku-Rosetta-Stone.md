@@ -14,16 +14,16 @@ See [[Differences from Dokku]] for the full rundown of differences between the t
 
 | dokku | plushu |
 | --- | --- |
-| `$DOKKU_ROOT` | `$PLUSHU_ROOT` |
+| `$DOKKU_ROOT` | `$PLUSHU_ROOT` (core assets) or `$PLUSHU_DIR` (user content) |
 | `$DOKKU_TRACE` | `$PLUSHU_TRACE` |
 | `$PLUGIN_PATH` | `$PLUSHU_PLUGINS_DIR` |
 | `$(sed "s#^$PLUGIN_PATH/(.*?)/[^/]\$"'#\1#' <<<"$0")` | `$PLUSHU_PLUGIN_NAME` |
 | `pluginhook` | `$PLUSHU_ROOT/lib/plushook` |
-| `$DOKKU_ROOT/$APP` | `$PLUSHU_ROOT/apps/$app` (for app config files)<br>`$PLUSHU_ROOT/repos/$app` (for Git repo) |
-| `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_ROOT/apps/$app/config.env` |
-| `$DOKKU_ROOT/$APP/CONTAINER` | `$PLUSHU_ROOT/apps/$app/proc/web.cid` |
-| `$DOKKU_ROOT/tls` (newer versions)<br>`$DOKKU_ROOT/ssl` (older versions) | `$PLUSHU_ROOT/ssl` |
-| `$DOKKU_ROOT/$APP/tls` (newer versions)<br>`$DOKKU_ROOT/$APP/ssl` (older versions) | `$PLUSHU_ROOT/ssl/$app` |
+| `$DOKKU_ROOT/$APP` | `$PLUSHU_DIR/apps/$app` (for app config files)<br>`$PLUSHU_ROOT/repos/$app` (for Git repo) |
+| `$DOKKU_ROOT/$APP/ENV` | `$PLUSHU_DIR/apps/$app/config.env` |
+| `$DOKKU_ROOT/$APP/CONTAINER` | `$PLUSHU_DIR/apps/$app/proc/web.cid` |
+| `$DOKKU_ROOT/tls` (newer versions)<br>`$DOKKU_ROOT/ssl` (older versions) | `$PLUSHU_DIR/ssl` |
+| `$DOKKU_ROOT/$APP/tls` (newer versions)<br>`$DOKKU_ROOT/$APP/ssl` (older versions) | `$PLUSHU_DIR/ssl/$app` |
 
 ## Hooks
 
