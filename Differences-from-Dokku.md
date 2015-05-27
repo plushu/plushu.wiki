@@ -16,7 +16,7 @@ See the [Plusku Differences from Dokku](https://github.com/plushu/plusku/wiki/Di
 - The core of Plushu has no dependencies (apart from Bash and other standard core utils).
   - Dokku has several dependencies that it sets up on install, and only expects to run in an Ubuntu environment.
   - Plushu core expects either Git or Curl to be present at installation, as it will use one of those to install the core plugins (`help`, `plugins`, `version`, and (if Git is present) `git`).
-  - Plusku, the Plushu stack that is analogous to Dokku, has the same dependencies, which it checks for on installation and warns/fails if they are missing.
+  - Plusku (the Plushu setup that is analogous to Dokku) depends on Docker, which it checks for on installation and warns/fails if it is are missing.
 - Plushu's installation is a Bash script (that can be run immediately after downloading, making its "bootstrap script" two lines total).
   - Dokku's installation (after the significantly-heavier bootstrap script) is a Makefile.
 
