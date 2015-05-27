@@ -10,6 +10,10 @@ This was going to be a plugin that would install itself as a service to run at s
 
 It was abandoned because, in the rare case that a plugin does need to perform actions at system startup, it usually has further requirements (such as a dependency) that would be better handled by its own specific systemd or Upstart unit.
 
+## plushu-backup
+
+This was a planned plugin [for feature parity with Dokku](https://trello.com/c/4A0SRvxx/13-backup). However, Dokku's backup plugin never really made sense (it backs up configs but not the code base?) - there are many different ways users could expect "backup" to work (sending a tarball of /home/plushu to Tarsnap/Glacier, replicating addon content to replica nodes, etc), and no one approach lends itself more to a "backup" plugin than another.
+
 ## plushu-dokku-plugins-plugin and dokku-plushu-plugins-plugin
 
 These were going to be plugins that would attempt to provide cross-compatibility between plugins for Plushu and plugins for Dokku ("plushu-dokku-plugins-plugin" being the plugin to emulate Dokku in Plushu, and "dokku-plushu-plugins-plugin" being the plugin to emulate Plushu in Dokku).
