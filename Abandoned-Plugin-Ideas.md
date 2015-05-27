@@ -2,7 +2,9 @@
 
 This was meant to be an example plugin that would use every capability of plugins available, used for testing the fledgling `plugins` install and update system, as well as providing a template to start writing new plugins from.
 
-It was abandoned because its purpose ended up being superseded by the writing of *real* plugins for Plusku: testing the integrated ecosystem in action provides a better test of "every feature an app can have" than a contrived standalone plugin, and reading / copying code from *actual* plugins for Plushu (complimented by the [[Style Guide]]) yields a better example of how plugins should be written than any meaningless "sample" ever could.
+It was abandoned because its purpose ended up being superseded by the writing of *real* plugins for Plusku: testing the integrated ecosystem in action provides a better test of "every feature an app can have" than a contrived standalone plugin, and reading / copying code from *actual* plugins for Plushu (complimented by the [Style Guide][]) yields a better example of how plugins should be written than any meaningless "sample" ever could.
+
+[Style Guide]: https://github.com/plushu/bash-style-guide
 
 ## plushu-startup
 
