@@ -8,6 +8,10 @@ Similarly, Plushu plugin repo names should be prefixed with `plushu-` (it gets s
 
 Ending the project name with `-plugin` (which is also stripped by the installer) is case-by-case discretionary, for when just `plushu-` followed by the name sounds like something that the repository would contain (such as `plushu-plugins-plugin` over `plushu-plugins`).
 
+The order of components in a plugin's name (eg. `plushu-app-nginx-upstream-docker` vs `plushu-docker-upstream-app-nginx`) should loosely try to go in order of parts that are less likely to have variants to parts more likely to have variants, with closely-tied name components (like `nginx-upstream`) close together. However, it's not worth bikeshedding or renaming a plugin if these guesses end up being off the mark.
+
+It's only worth renaming a plugin when the name would be better suited to a new plugin, and has become inaccurate for what the plugin actually does. When performing a rename under these circumstances, you may address other issues (such as `plushu-release-env` adding `app` when renaming to `plushu-release-app-profile` to accurately reflect that it does not implement the separately-defined `env` hooks). If a plugin's name isn't great, but it's unambiguous relative to other plugins that exist (or are being written), it should keep its legacy name.
+
 ## Install scripts
 
 ### Re-runnability
