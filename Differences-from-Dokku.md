@@ -29,7 +29,7 @@ See the [Plusku Differences from Dokku](https://github.com/plushu/plusku/wiki/Di
 
 ## Style / Code conventions
 
-- Plushu, in general, outputs less than Dokku.
+- Plushu, in general, outputs less than Dokku (though [this may change in the future](https://github.com/plushu/plushu-build-cedarish/issues/8)).
   - Dokku's `config` commands outputs usage with (some) errors.
     - Plushu's `config` errors only list the error.
   - Dokku's `config:set` and `config:unset` commands output the changed variables.
