@@ -73,7 +73,7 @@ See the [Plusku Differences from Dokku](https://github.com/plushu/plusku/wiki/Di
   - Dokku uses [sshcommand][] to explicitly set the dokku shell script as a command for each key in `.ssh/authorized_keys`. Any key added to the file by other means will not start in the context of the Dokku script.
 - Plushu runs hook scripts found via file globbing, individually.
   - Dokku uses [pluginhook][] to call its hooks, piping the output of each script into the next one.
-- Hooks in plushu can be granularly ordered by placing numbered files in a subdirectory with the hook's name.
+- Plugins' hook scripts in Plushu are granularly ordered by placing numbered files in a subdirectory with the hook's name.
   - Dokku / pluginhook expects plugins to be numbered, and uses plugin names for priority.
 
 [sshcommand]: https://github.com/progrium/sshcommand
